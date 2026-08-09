@@ -67,3 +67,6 @@ Markdown | Result | Shortcut
 
 ## Issues
 修复 [Issue #5](https://github.com/anguer/vue-editor/issues/5)
+
+## License
+This project is licensed under the MIT License.
