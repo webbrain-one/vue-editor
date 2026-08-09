@@ -1,3 +1,5 @@
+
+
 # Vue Editor
 
 [![VueEditor](https://img.shields.io/npm/v/vue-md-editor.svg)](https://www.npmjs.org/package/vue-md-editor) [![NPM downloads](http://img.shields.io/npm/dm/vue-md-editor.svg)](https://npmjs.org/package/vue-md-editor) [![JS gzip size](http://img.badgesize.io/https://unpkg.com/vue-md-editor/dist/vue-editor.min.js?compression=gzip&label=gzip%20size:%20JS)](https://unpkg.com/vue-md-editor/dist/vue-editor.min.js)
@@ -49,7 +51,7 @@ new Vue({
 ## Dependencies
 - [marked](https://github.com/chjj/marked)
 - [highlight.js](https://github.com/isagalaev/highlight.js)
-- If you want's to use [highlight.js style](https://cdnjs.com/libraries/highlight.js/).
+- If you want to use a [highlight.js style](https://cdnjs.com/libraries/highlight.js/), you need to import it manually.
 
 ## Keyboards
 Markdown | Result | Shortcut
